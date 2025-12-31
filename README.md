@@ -7,7 +7,7 @@ dengan konsep OOP dan JDBC.
 ## Fitur
 - Antrian darurat, berat, sedang, ringan
 - Prioritas pasien lansia, ibu hamil, disabilitas
-- Koneksi database MySQL/MariaDB
+- Koneksi database MySQL
 
 ## Teknologi
 - Java
